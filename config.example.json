@@ -1,0 +1,18 @@
+{
+  "cookies_list": [
+    {
+      "auth_token": "ISI_AUTH_TOKEN_AKUN_1",
+      "ct0": "ISI_CT0_AKUN_1"
+    },
+    {
+      "auth_token": "ISI_AUTH_TOKEN_AKUN_2",
+      "ct0": "ISI_CT0_AKUN_2"
+    }
+  ],
+  "keywords": ["Prabowo"],
+  "target_tweets": 500,
+  "tweets_per_account": 250,
+  "delay_between_requests": 10,
+  "max_tweets_per_request": 100,
+  "max_retry_on_duplicate": 5
+}

@@ -1,0 +1,20 @@
+# Kredensial & konfigurasi lokal
+config.json
+.env
+
+# Hasil scraping
+hasil_scraping/
+*.csv
+*.json
+!config.example.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter / analisis (bukan bagian scraper)
+*.ipynb
+lexicon_*.csv
+key_norm.csv
